@@ -1,6 +1,12 @@
 # AEMT-OSCP
 An Automated Evolutionary Modularization Technique for Optimized Sequential Software Source Code Parallelization
  
+## Current repository status
+
+The diagram describes the proposed architecture. The available implementation materials are the [WCET guide](WCET/README.md), [C++ example](WCET/main.cpp) and [LLVM bitcode](WCET/main.bc). The complete parser, optimizer and parallelization pipeline are not included. LLVM toolchain compatibility and timing assumptions must be checked before interpreting results.
+
+## Proposed architecture
+
 ```mermaid
 graph TD
     A[Source Code Input] --> B[AST Parser]
@@ -22,3 +28,4 @@ graph TD
     style J fill:#e8f5e8
     style K fill:#fff3e0
     style L fill:#f3e5f5
+```
