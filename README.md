@@ -29,3 +29,11 @@ graph TD
     style K fill:#fff3e0
     style L fill:#f3e5f5
 ```
+
+## Related implementations
+
+- [cppdep](https://github.com/yamenetoo/cppdep) — Dependency graphs, Markov models and modularization experiments.
+- [sbmmod](https://github.com/yamenetoo/sbmmod) — Statistical module discovery with stochastic block models.
+- [CodeAnalyzer](https://github.com/yamenetoo/CodeAnalyzer) — Source scanning and timing experiments.
+
+If these tools are useful in your work, consider starring the relevant repository and sharing reproducible feedback.
